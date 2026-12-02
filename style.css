@@ -1,0 +1,23 @@
+body {
+    background-color: #EEEFF1;
+    color: #222222;
+    font-family: "Georgia",serif;
+    font-size: 21px;
+    max-width: 1450px;
+    margin: 0 auto;
+}
+
+h1 {
+    text-align: center;
+}
+
+nav {
+    text-align: center;
+}
+
+header {
+    background-color: #FFFFF;
+    padding: 20px;
+    border: 1px solid #CCCCC;
+    border-radius: 5px;
+}
