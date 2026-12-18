@@ -35,3 +35,12 @@ header {
 .about p {
     text-align: left;
 }
+
+footer {
+    text-align: center;
+    font-size: 14px;
+    color: #666666;
+    margin-top: 40px;
+    padding: 15px;
+    border-top: 1px solid #CCCCCC;
+}
